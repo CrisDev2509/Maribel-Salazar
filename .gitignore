@@ -1,0 +1,137 @@
+# ======================================
+# Unity .gitignore (actualizado 2025)
+# ======================================
+
+# --- Archivos del sistema operativo ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Archivos temporales de Unity ---
+Library/
+Temp/
+Obj/
+Build/
+Builds/
+Logs/
+MemoryCaptures/
+UserSettings/
+Packages/com.unity.package-manager-ui/
+
+# --- Archivos de cache ---
+sysinfo.txt
+*.stackdump
+
+# --- Archivos generados automáticamente ---
+*.pidb
+*.suo
+*.user
+*.userprefs
+*.unityproj
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.db
+*.bak
+*.backup
+*.tmp
+*.temp
+*.crash
+*.ncb
+*.log
+*.orig
+*.obj
+
+# --- Configuración local del IDE ---
+.vscode/
+.idea/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+
+# --- Archivos del nuevo Input System ---
+*.inputactions*.meta
+*.inputactions*
+
+# --- Carpetas de builds ---
+[Bb]uild/
+[Bb]uilds/
+[Bb]in/
+[Dd]ebug/
+[Rr]elease/
+[Rr]eleases/
+
+# --- TextMesh Pro ---
+[Tt]extMesh Pro/Resources/*.asset
+
+# --- Datos de colaboración ---
+CollabSnapshot/
+Assets/AssetStoreTools*
+
+# --- Archivos del Editor ---
+*.unitypackage
+*.apk
+*.aab
+*.xcodeproj
+*.xcworkspace
+*.xcuserstate
+*.xcuserdata/
+*.ipa
+*.app
+*.exe
+
+# --- Archivos de cache de Addressables ---
+/ServerData/
+Assets/AddressableAssetsData/*.bin*
+Assets/AddressableAssetsData/*.json
+
+# --- Archivos de perfiles de rendimiento ---
+*.psess
+*.vsp
+*.vspx
+*.sap
+
+# --- Datos de rendimiento / crash ---
+*.dmp
+*.mdmp
+
+# --- Carpetas opcionales (si usas Rider o JetBrains) ---
+.idea/
+*.sln.iml
+
+# --- Plastic SCM ---
+PlasticSCM/
+
+# --- JetBrains Rider ---
+.idea/
+*.sln.iml
+
+# --- Visual Studio Code ---
+.vscode/
+
+# --- Unity Cloud Build ---
+/unitybuild/
+
+# --- Archivos generados por builds móviles ---
+*.apk
+*.aab
+*.obb
+
+# --- Otros ---
+obj/
+.gradle/
+gradle/
+ExportedObj/
+.consulo/
+.env
+.env.*
